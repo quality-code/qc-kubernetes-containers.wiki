@@ -9,7 +9,7 @@ Se ha asignado a su equipo la tarea de modernizar la aplicación y trasladarla a
 
 La aplicación **TripInsights**, que alguna vez fue un monolito, se ha refactorizado en varios microservicios:
 
-
+![Img1](https://webqualitycode.sharepoint.com/:i:/s/Comercial/EeY53AM8A3hAhzN-1wNUKBQBXwMdpJpnfi-MhNClxgq7GA?e=4Pd99n)
 ![Img1.png](/.attachments/Img1-31e48107-5c23-4769-924f-4be855793f7c.png)
 
 - **Trip Viewer WebApp (.NET Core)**: sus clientes utilizan esta aplicación web para revisar sus puntajes de manejo y viajes. Los viajes se están simulando contra las API dentro del entorno del Laboratorio.
